@@ -1,0 +1,79 @@
+PlayLab-AI-Game-Content-Engine/
+├── .github/
+│   └── workflows/
+│       └── tests.yml
+├── backend/
+│   ├── app/
+│   │   ├── __init__.py
+│   │   ├── db.py
+│   │   ├── engine.py
+│   │   ├── main.py
+│   │   ├── prompts.py
+│   │   └── schemas.py
+│   ├── tests/
+│   │   ├── conftest.py
+│   │   ├── test_api.py
+│   │   ├── test_banks.py
+│   │   ├── test_engine.py
+│   │   ├── test_findings.py
+│   │   └── test_judge.py
+│   └── requirements.txt
+├── data/
+│   └── evaluation_cases/
+│       └── cases.json
+├── docs/
+│   ├── API_REFERENCE.md
+│   ├── ARCHITECTURE.md
+│   ├── DATABASE_DESIGN.md
+│   ├── EVALUATION_FRAMEWORK.md
+│   ├── EXPERIMENT_LOG.md
+│   ├── FAILURE_TAXONOMY.md
+│   ├── GITHUB_PUBLICATION.md
+│   ├── MY_PROJECT_TALK_TRACK.md
+│   ├── PROJECT_AND_INTERVIEW_HANDBOOK.docx
+│   ├── PROJECT_AND_INTERVIEW_HANDBOOK.md
+│   ├── PROJECT_AND_INTERVIEW_HANDBOOK.pdf
+│   └── RESUME_CLAIMS.md
+├── frontend/
+│   ├── src/
+│   │   ├── api.ts
+│   │   ├── content-editor.tsx
+│   │   ├── editor.css
+│   │   ├── hero-art.tsx
+│   │   ├── icons.tsx
+│   │   ├── main.tsx
+│   │   ├── style.css
+│   │   └── types.ts
+│   ├── tests/
+│   │   └── api.test.mjs
+│   ├── .dockerignore
+│   ├── Dockerfile
+│   ├── eslint.config.js
+│   ├── index.html
+│   ├── package-lock.json
+│   ├── package.json
+│   ├── tsconfig.json
+│   └── vite.config.ts
+├── reports/
+│   ├── benchmarks/
+│   │   ├── baseline.md
+│   │   ├── comparison.csv
+│   │   ├── comparison.json
+│   │   ├── comparison.md
+│   │   └── structured.md
+│   └── QA_REPORT.md
+├── scripts/
+│   ├── build_handbook.py
+│   ├── export_benchmark_report.py
+│   ├── generate_demo_data.py
+│   ├── project_tree.py
+│   ├── run_benchmark.py
+│   └── seed_database.py
+├── .env.example
+├── .gitignore
+├── docker-compose.yml
+├── Dockerfile
+├── LICENSE
+├── Makefile
+├── PROJECT_TREE.txt
+└── README.md

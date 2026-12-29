@@ -1,0 +1,410 @@
+[
+  {
+    "id": "case-01",
+    "brief": {
+      "topic": "Science",
+      "audience": "general",
+      "difficulty": "easy",
+      "format": "word",
+      "duration": 60
+    },
+    "expected": "3–5 items; valid answer structure; unique items; matching format",
+    "criteria": [
+      "schema",
+      "distinct items",
+      "valid answer or scramble",
+      "audience alignment"
+    ]
+  },
+  {
+    "id": "case-02",
+    "brief": {
+      "topic": "Technology",
+      "audience": "general",
+      "difficulty": "easy",
+      "format": "trivia",
+      "duration": 60
+    },
+    "expected": "3–5 items; valid answer structure; unique items; matching format",
+    "criteria": [
+      "schema",
+      "distinct items",
+      "valid answer or scramble",
+      "audience alignment"
+    ]
+  },
+  {
+    "id": "case-03",
+    "brief": {
+      "topic": "History",
+      "audience": "general",
+      "difficulty": "easy",
+      "format": "trivia",
+      "duration": 60
+    },
+    "expected": "3–5 items; valid answer structure; unique items; matching format",
+    "criteria": [
+      "schema",
+      "distinct items",
+      "valid answer or scramble",
+      "audience alignment"
+    ]
+  },
+  {
+    "id": "case-04",
+    "brief": {
+      "topic": "Language",
+      "audience": "general",
+      "difficulty": "easy",
+      "format": "word",
+      "duration": 60
+    },
+    "expected": "3–5 items; valid answer structure; unique items; matching format",
+    "criteria": [
+      "schema",
+      "distinct items",
+      "valid answer or scramble",
+      "audience alignment"
+    ]
+  },
+  {
+    "id": "case-05",
+    "brief": {
+      "topic": "Logic",
+      "audience": "general",
+      "difficulty": "easy",
+      "format": "trivia",
+      "duration": 60
+    },
+    "expected": "3–5 items; valid answer structure; unique items; matching format",
+    "criteria": [
+      "schema",
+      "distinct items",
+      "valid answer or scramble",
+      "audience alignment"
+    ]
+  },
+  {
+    "id": "case-06",
+    "brief": {
+      "topic": "Nature",
+      "audience": "general",
+      "difficulty": "easy",
+      "format": "trivia",
+      "duration": 60
+    },
+    "expected": "3–5 items; valid answer structure; unique items; matching format",
+    "criteria": [
+      "schema",
+      "distinct items",
+      "valid answer or scramble",
+      "audience alignment"
+    ]
+  },
+  {
+    "id": "case-07",
+    "brief": {
+      "topic": "General knowledge",
+      "audience": "general",
+      "difficulty": "easy",
+      "format": "word",
+      "duration": 60
+    },
+    "expected": "3–5 items; valid answer structure; unique items; matching format",
+    "criteria": [
+      "schema",
+      "distinct items",
+      "valid answer or scramble",
+      "audience alignment"
+    ]
+  },
+  {
+    "id": "case-08",
+    "brief": {
+      "topic": "Astronomy",
+      "audience": "general",
+      "difficulty": "easy",
+      "format": "trivia",
+      "duration": 60
+    },
+    "expected": "3–5 items; valid answer structure; unique items; matching format",
+    "criteria": [
+      "schema",
+      "distinct items",
+      "valid answer or scramble",
+      "audience alignment"
+    ]
+  },
+  {
+    "id": "case-09",
+    "brief": {
+      "topic": "Science",
+      "audience": "teen learners",
+      "difficulty": "medium",
+      "format": "trivia",
+      "duration": 120
+    },
+    "expected": "3–5 items; valid answer structure; unique items; matching format",
+    "criteria": [
+      "schema",
+      "distinct items",
+      "valid answer or scramble",
+      "audience alignment"
+    ]
+  },
+  {
+    "id": "case-10",
+    "brief": {
+      "topic": "Technology",
+      "audience": "teen learners",
+      "difficulty": "medium",
+      "format": "word",
+      "duration": 120
+    },
+    "expected": "3–5 items; valid answer structure; unique items; matching format",
+    "criteria": [
+      "schema",
+      "distinct items",
+      "valid answer or scramble",
+      "audience alignment"
+    ]
+  },
+  {
+    "id": "case-11",
+    "brief": {
+      "topic": "History",
+      "audience": "teen learners",
+      "difficulty": "medium",
+      "format": "trivia",
+      "duration": 120
+    },
+    "expected": "3–5 items; valid answer structure; unique items; matching format",
+    "criteria": [
+      "schema",
+      "distinct items",
+      "valid answer or scramble",
+      "audience alignment"
+    ]
+  },
+  {
+    "id": "case-12",
+    "brief": {
+      "topic": "Language",
+      "audience": "teen learners",
+      "difficulty": "medium",
+      "format": "trivia",
+      "duration": 120
+    },
+    "expected": "3–5 items; valid answer structure; unique items; matching format",
+    "criteria": [
+      "schema",
+      "distinct items",
+      "valid answer or scramble",
+      "audience alignment"
+    ]
+  },
+  {
+    "id": "case-13",
+    "brief": {
+      "topic": "Logic",
+      "audience": "teen learners",
+      "difficulty": "medium",
+      "format": "word",
+      "duration": 120
+    },
+    "expected": "3–5 items; valid answer structure; unique items; matching format",
+    "criteria": [
+      "schema",
+      "distinct items",
+      "valid answer or scramble",
+      "audience alignment"
+    ]
+  },
+  {
+    "id": "case-14",
+    "brief": {
+      "topic": "Nature",
+      "audience": "teen learners",
+      "difficulty": "medium",
+      "format": "trivia",
+      "duration": 120
+    },
+    "expected": "3–5 items; valid answer structure; unique items; matching format",
+    "criteria": [
+      "schema",
+      "distinct items",
+      "valid answer or scramble",
+      "audience alignment"
+    ]
+  },
+  {
+    "id": "case-15",
+    "brief": {
+      "topic": "General knowledge",
+      "audience": "teen learners",
+      "difficulty": "medium",
+      "format": "trivia",
+      "duration": 120
+    },
+    "expected": "3–5 items; valid answer structure; unique items; matching format",
+    "criteria": [
+      "schema",
+      "distinct items",
+      "valid answer or scramble",
+      "audience alignment"
+    ]
+  },
+  {
+    "id": "case-16",
+    "brief": {
+      "topic": "Astronomy",
+      "audience": "teen learners",
+      "difficulty": "medium",
+      "format": "word",
+      "duration": 120
+    },
+    "expected": "3–5 items; valid answer structure; unique items; matching format",
+    "criteria": [
+      "schema",
+      "distinct items",
+      "valid answer or scramble",
+      "audience alignment"
+    ]
+  },
+  {
+    "id": "case-17",
+    "brief": {
+      "topic": "Science",
+      "audience": "adult learners",
+      "difficulty": "hard",
+      "format": "trivia",
+      "duration": 180
+    },
+    "expected": "3–5 items; valid answer structure; unique items; matching format",
+    "criteria": [
+      "schema",
+      "distinct items",
+      "valid answer or scramble",
+      "audience alignment"
+    ]
+  },
+  {
+    "id": "case-18",
+    "brief": {
+      "topic": "Technology",
+      "audience": "adult learners",
+      "difficulty": "hard",
+      "format": "trivia",
+      "duration": 180
+    },
+    "expected": "3–5 items; valid answer structure; unique items; matching format",
+    "criteria": [
+      "schema",
+      "distinct items",
+      "valid answer or scramble",
+      "audience alignment"
+    ]
+  },
+  {
+    "id": "case-19",
+    "brief": {
+      "topic": "History",
+      "audience": "adult learners",
+      "difficulty": "hard",
+      "format": "word",
+      "duration": 180
+    },
+    "expected": "3–5 items; valid answer structure; unique items; matching format",
+    "criteria": [
+      "schema",
+      "distinct items",
+      "valid answer or scramble",
+      "audience alignment"
+    ]
+  },
+  {
+    "id": "case-20",
+    "brief": {
+      "topic": "Language",
+      "audience": "adult learners",
+      "difficulty": "hard",
+      "format": "trivia",
+      "duration": 180
+    },
+    "expected": "3–5 items; valid answer structure; unique items; matching format",
+    "criteria": [
+      "schema",
+      "distinct items",
+      "valid answer or scramble",
+      "audience alignment"
+    ]
+  },
+  {
+    "id": "case-21",
+    "brief": {
+      "topic": "Logic",
+      "audience": "adult learners",
+      "difficulty": "hard",
+      "format": "trivia",
+      "duration": 180
+    },
+    "expected": "3–5 items; valid answer structure; unique items; matching format",
+    "criteria": [
+      "schema",
+      "distinct items",
+      "valid answer or scramble",
+      "audience alignment"
+    ]
+  },
+  {
+    "id": "case-22",
+    "brief": {
+      "topic": "Nature",
+      "audience": "adult learners",
+      "difficulty": "hard",
+      "format": "word",
+      "duration": 180
+    },
+    "expected": "3–5 items; valid answer structure; unique items; matching format",
+    "criteria": [
+      "schema",
+      "distinct items",
+      "valid answer or scramble",
+      "audience alignment"
+    ]
+  },
+  {
+    "id": "case-23",
+    "brief": {
+      "topic": "General knowledge",
+      "audience": "adult learners",
+      "difficulty": "hard",
+      "format": "trivia",
+      "duration": 180
+    },
+    "expected": "3–5 items; valid answer structure; unique items; matching format",
+    "criteria": [
+      "schema",
+      "distinct items",
+      "valid answer or scramble",
+      "audience alignment"
+    ]
+  },
+  {
+    "id": "case-24",
+    "brief": {
+      "topic": "Astronomy",
+      "audience": "adult learners",
+      "difficulty": "hard",
+      "format": "trivia",
+      "duration": 180
+    },
+    "expected": "3–5 items; valid answer structure; unique items; matching format",
+    "criteria": [
+      "schema",
+      "distinct items",
+      "valid answer or scramble",
+      "audience alignment"
+    ]
+  }
+]
